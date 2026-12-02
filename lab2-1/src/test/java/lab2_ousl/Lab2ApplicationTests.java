@@ -1,4 +1,4 @@
-package lab2_ousl.lab2;
+package lab2_ousl;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -9,5 +9,4 @@ class Lab2ApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
